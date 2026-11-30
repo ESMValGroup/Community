@@ -56,7 +56,7 @@ Presentations
 
 |    Date      |        Title                      |    Venue/Audience    |    Presenter     | Link  to material/ announcement |
 |--------------|-----------------------------------|----------------------|------------------|---------------------------------|
-| 2026-11-11   | CMIP data analysis: Tools and Tutorials (incl. ESMValTool)| Online seminar for early career researchers organized by [Fresh Eyes on CMIP](https://fresh-eyes.wcrp-cmip.org/about) | [@egalytska](https://github.com/egalytska)|[slides and further materials](https://github.com/WCRP-CMIP/Online-seminar-on-CMIP-data-analysis-2026-by-FEoCMIP/blob/main/ESMValTool/Introduction_ESMValTool.pdf) |
+| 2026-11-11   | CMIP data analysis: Tools and Tutorials (incl. ESMValTool)| Online seminar for early career researchers organized by [Fresh Eyes on CMIP](https://fresh-eyes.wcrp-cmip.org/about) | [@egalytska](https://github.com/egalytska)| [slides](./files/ESMValTool_Fresh_Eyes_online_seminar_11112026.pdf) |
 | 2026-04-10   | Analyzing climate model data with the Rapid Evaluation Framework and ESMValTool | [NWO NAC 2026](https://nwonac.nl/) | Bouwe [@bouweandela](https://github.com/bouweandela)  | [poster](https://zenodo.org/records/19481560) |
 | 2025-11-27   | Earth System Model Evaluation Tool (ESMValTool): Analyzing CMIP-style data made easy | natESM Master course University of Cologne | Birgit [@hb326](https://github.com/hb326)  |  |
 | 2025-03-21   | Optimizing the computational Performance of the Earth System Model Evaluation Tool with Dask | [NWO NAC 2025](https://nwonac.nl/) | Bouwe [@bouweandela](https://github.com/bouweandela)  | [poster](https://doi.org/10.5281/zenodo.15088006) |
