@@ -1,4 +1,5 @@
-README file for November 2026 ESMValTool (online) workshop.
+# ESMValTool workshop: November 2026
 
-- meeting sumamries in Meeting_Summaries.md
-- see agenda information in https://github.com/ESMValGroup/Community/discussions/315
+- meeting summaries in Meeting_Summaries.md
+- https://github.com/ESMValGroup/Community/discussions/315
+provides more information about this workshop
