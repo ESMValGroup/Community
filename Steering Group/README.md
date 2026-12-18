@@ -18,3 +18,4 @@ The Steering Group succeeded the [proto-Steering Group](../Steering%20Group/prot
   - [2026-05-26](Minutes/20260526.md)
   - [2026-09-29](Minutes/20260929.md)
   - [2026-10-27](Minutes/20261027.md)
+  - [2026-12-08](Minutes/20261208.md)
